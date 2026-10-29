@@ -359,7 +359,7 @@ def spearman_correlation_deviation(
             warnings.warn(
                 f"Spearman rank-correlation deviation in fold {k} exceeds "
                 f"threshold ({float(dev.item()):.4f} > {threshold:.4f}). "
-                "Coordinate-pair dependence structure differs from the pooled distribution"
+                "Coordinate-pair dependence structure differs from the pooled distribution",
                 UserWarning,
                 stacklevel=2,
             )
