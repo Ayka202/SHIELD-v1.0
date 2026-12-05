@@ -11,7 +11,9 @@ The reliability of machine-learning models for scientific discovery depends on t
 
 
 <p align="center">
-  <img src="abstract.png" alt="SHIELD graphical abstract" width="100%">
+  <video autoplay loop muted playsinline width="100%">
+    <source src="./SHIELD_Demo.mp4" type="video/mp4">
+  </video>
 </p>
 
 
