@@ -1,20 +1,14 @@
 <h1 align="center">SHIELD v1.0</h1>
 <h3 align="center">Structure-aware Hybrid Integrated Evaluation by Leakage-aware Data splitting</h3>
 
-<video autoplay loop muted playsinline width="100%">
-  <source src="SHIELD_Demo.mp4" type="video/mp4">
-</video>
+<p align="center">
+  <img src="abstract.png" alt="SHIELD graphical abstract" width="100%">
+</p>
 
 ## Abstract
 
 The reliability of machine-learning models for scientific discovery depends on their ability to generalize to genuinely unseen data rather than interpolate between structurally similar examples. Conventional train-test splits frequently place closely related samples on both sides of the partition, leading to information leakage and overly optimistic estimates of predictive performance. Existing splitting methods typically address only a single source of leakage, limiting their ability to construct realistic out-of-distribution benchmarks across diverse scientific domains. SHIELD is a general framework that jointly optimizes hierarchical containment, feature-space connectivity, and distributional constraints to generate leakage-aware dataset partitions while remaining applicable across heterogeneous data modalities. Across eight benchmarks spanning materials science, additive manufacturing, structural biology, toxicology, and quantum chemistry, SHIELD consistently produces more structurally distinct train-test partitions than random, clustering-based, and domain-specific splitting methods, yielding more stringent and realistic assessments of model generalization while resolving overlapping paired entities without discarding data.
 
-
-<p align="center">
-  <video autoplay loop muted playsinline width="100%">
-    <source src="./SHIELD_Demo.mp4" type="video/mp4">
-  </video>
-</p>
 
 
 ## Repository structure
